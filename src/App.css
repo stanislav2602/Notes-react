@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: white;
+  padding: 20px;
+}
+
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: normal;
+  color: #000;
+  margin: 0;
+}
+
+.refresh-btn {
+  width: 32px;
+  height: 32px;
+  border: 2px solid #000;
+  background: white;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  color: #2ecc71;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.refresh-btn:hover {
+  background: #f0f0f0;
+}
+
+.error-message {
+  color: #e74c3c;
+  padding: 8px 0;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #e74c3c;
+  font-size: 14px;
+}
+
+.empty-message {
+  text-align: center;
+  color: #999;
+  padding: 40px 0;
+  font-size: 14px;
+}
+
+.notes-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  align-items: start;
+  margin-bottom: 30px;
+}
+
+.note-card {
+  position: relative;
+  padding: 12px 32px 12px 12px;
+  border: 2px solid #000;
+  border-radius: 4px;
+  background: white;
+  display: flex;
+  align-items: flex-start;
+  word-break: break-word;
+  height: auto;
+  min-height: 50px;
+}
+
+.note-content {
+  font-size: 14px;
+  color: #000;
+  line-height: 1.5;
+  flex: 1;
+}
+
+.delete-btn {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 28px;
+  height: 28px;
+  border: 2px solid #000;
+  background: white;
+  color: #e74c3c;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s;
+  padding: 0;
+}
+
+.delete-btn:hover {
+  background: #fee;
+  transform: scale(1.1);
+  border-color: #e74c3c;
+}
+
+.notes-form-container {
+  border-top: 1px solid #e0e0e0;
+  padding-top: 20px;
+  max-width: calc(200px + 12px);
+}
+
+.form-label {
+  display: block;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.notes-form {
+  position: relative;
+  width: 100%;
+}
+
+.notes-form input {
+  width: 100%;
+  padding: 12px 50px 12px 12px;
+  border: 2px solid #000;
+  border-radius: 4px;
+  font-size: 14px;
+  background: white;
+  height: 48px;
+}
+
+.notes-form input:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.notes-form button {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  width: 36px;
+  height: 36px;
+  border: 2px solid #000;
+  background: white;
+  color: #000;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  padding: 0;
+}
+
+.notes-form button:hover:not(:disabled) {
+  background: #f0f0f0;
+}
+
+.notes-form button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
